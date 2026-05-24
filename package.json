@@ -1,0 +1,23 @@
+{
+  "name": "bbcc-scoring-pro",
+  "version": "1.0.0",
+  "description": "Premium cricket scoring single-page application for BBCC",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "cricket",
+    "scoring",
+    "club",
+    "sports",
+    "scorer"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
